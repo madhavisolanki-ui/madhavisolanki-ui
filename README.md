@@ -179,9 +179,9 @@ ML-based student performance prediction using academic data.
 #### â¡ Recent GitHub Activity
 
 - ð `dhruvsharda12/B.Tech_ICP_IA_10` â pushed 0 commits (2026-12-03)
-- ð´ `dhruvsharda12/B.Tech_ICP_IA_10` â forked (2026-12-03)
 - ð `dhruvsharda12/B.Tech_ICP_IA_10` â pull request opened (2026-12-03)
 - ð± `Chandni123-rawat/UrbanSpot-` â created branch feature/m3-owner-parking (2026-12-01)
 - ð `Chandni123-rawat/UrbanSpot-` â pushed 0 commits (2026-12-01)
 - ð `Chandni123-rawat/UrbanSpot-` â pull request merged (2026-12-02)
+- ð `madhavisolanki-ui/AgentShield` â made public (2026-11-29)
 <!-- END_ACTIVITY -->
